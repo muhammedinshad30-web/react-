@@ -1,0 +1,15 @@
+
+.Min{
+  display: grid;
+  justify-content: center;
+  align-content: center;
+  width: 900px;
+  height: 600px;
+  border: 5px,solid, gray;
+  margin-left: 170px;
+}
+ 
+.Ap{
+  width: 100px;
+  height: 70px;
+}
